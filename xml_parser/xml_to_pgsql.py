@@ -65,6 +65,7 @@ for file in xml_files:
         namespaces=ns
     )
 
+
     # Convert XPath lists into individual values
     member_id = member_id[0] if member_id else None
     first_name = first_name[0] if first_name else None
